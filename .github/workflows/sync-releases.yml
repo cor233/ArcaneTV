@@ -16,7 +16,26 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
-          SOURCE_REPO="apatan937/NextTGTV-Releases"
+          TARGET_REPO="${{ github.repository }}"
+
+          REPO_INFO=$(curl -sS -4 --retry 3 \
+            -H "Accept: application/vnd.github.v3+json" \
+            -H "Authorization: token $GH_TOKEN" \
+            "https://api.github.com/repos/$TARGET_REPO")
+
+          if ! echo "$REPO_INFO" | jq -e '.full_name' > /dev/null 2>&1; then
+            echo "错误：获取当前仓库信息失败。" >&2
+            echo "$REPO_INFO" >&2
+            exit 1
+          fi
+
+          SOURCE_REPO=$(echo "$REPO_INFO" | jq -r '.source.full_name // empty')
+          if [ -z "$SOURCE_REPO" ]; then
+            echo "错误：当前仓库不是 fork，无法获取根仓库。" >&2
+            exit 1
+          fi
+          echo "自动识别源仓库（source）: $SOURCE_REPO"
+
           PAGE=1
           PER_PAGE=100
           PAGES_FILE=$(mktemp)
