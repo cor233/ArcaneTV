@@ -1,0 +1,51 @@
+{
+    "schema":  1,
+    "channel":  "beta",
+    "versionName":  "17.2",
+    "versionCode":  10547,
+    "publishedAt":  "2026-12-07",
+    "notes":  "ArcaneTV 17.2\n- 修复：开启 libass 字幕时，播放内封多条 PGS / VobSub / DVB 位图字幕的片源会在读取线程对全部位图字幕轨进行提取期转码，导致电视卡顿、掉速与频繁 GC 的问题（改为与内核一致，仅在选轨后按需解码）\n- 修复：插件直链经跨域跳转偶发返回瞬时 200 时直接永久关闭多线程分片下载的问题，并补齐分片回退原因的诊断日志输出\n- 修复：播放时弹幕状态未及时同步、退出播放器后状态残留、以及隐藏控制栏或开关弹幕时偶发不显示弹幕的问题\n- 修复：弹幕自动匹配在局域网及本地代理环境下的连通性与播放状态回报异常，支持异步推送与实时弹幕且不打断已加载弹幕\n- 修复：影视名称与集数解析在多季剧集、片名含数字、括号标签、超千集番剧、预告片过滤及手动搜索时的匹配偏差\n- 修复：低内存设备拉取高密度弹幕时可能触发内存溢出，以及部分特殊格式或含异常字符的弹幕文件解析失败的问题\n- 优化：低配电视播放超大弹幕文件时在后台按时间均匀抽稀并改善渲染流畅度，同时将弹幕显示与本地弹幕设置纳入备份恢复",
+    "minSupportedCode":  0,
+    "apks":  {
+                 "arm32":  {
+                               "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v17.2/ArcaneTV-17.2-arm32.apk",
+                               "sha256":  "d522d86f48643c4ff2b205f2b172bbabd0eaa983429c9ddee342ee112946409f",
+                               "size":  74203184,
+                               "dm":  {
+                                          "p28":  {
+                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v17.2/ArcaneTV-17.2-arm32-p28.dm",
+                                                      "sha256":  "b2d1c115bed7ba587b5308bbf532ecec150532fac0786dc4ad3d9d144be791a2"
+                                                  },
+                                          "p31":  {
+                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v17.2/ArcaneTV-17.2-arm32-p31.dm",
+                                                      "sha256":  "fd16f3f50aff096c803abc654421367095aa537c79bf0b8ec6c2602d17f8b5eb"
+                                                  }
+                                      }
+                           },
+                 "arm64":  {
+                               "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v17.2/ArcaneTV-17.2-arm64.apk",
+                               "sha256":  "25e7c3fec38adfefdf911d216fac00697e3c36cdd182f257bd390365a6ac6ea0",
+                               "size":  76791468,
+                               "dm":  {
+                                          "p28":  {
+                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v17.2/ArcaneTV-17.2-arm64-p28.dm",
+                                                      "sha256":  "b2d1c115bed7ba587b5308bbf532ecec150532fac0786dc4ad3d9d144be791a2"
+                                                  },
+                                          "p31":  {
+                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v17.2/ArcaneTV-17.2-arm64-p31.dm",
+                                                      "sha256":  "fd16f3f50aff096c803abc654421367095aa537c79bf0b8ec6c2602d17f8b5eb"
+                                                  }
+                                      }
+                           }
+             },
+    "mirrors":  [
+                    "https://gh-proxy.com/",
+                    "https://gh.acmsz.top/",
+                    "https://cdn.akaere.online/",
+                    "https://ghm.078465.xyz/",
+                    "https://github.tbap.top/",
+                    "https://gh-proxy.org/",
+                    "https://ghfast.top/",
+                    "https://gh.sixyin.com/"
+                ]
+}
