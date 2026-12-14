@@ -1,39 +1,39 @@
 {
     "schema":  1,
     "channel":  "stable",
-    "versionName":  "17.9",
-    "versionCode":  10554,
-    "publishedAt":  "2026-12-08",
-    "notes":  "ArcaneTV 17.9\n- 优化：影视详情页「播放资源」区移至剧集海报卡片下方，新增清晰度筛选（全部 / 4K / 1080P / 其他）与三行固定宽资源卡片，完整展示画质规格、大小码率与所属来源名称，保持高对比白底黑字焦点与错峰自动搜源隔离重组\n- 优化：插件接口首页顶栏直播与搜索图标同步为首页同款统一线性矢量图标（直播波纹款），全端导航视觉保持一致\n- 包含 17.8 全部界面与交互重构：顶栏大胶囊合并设置与统一顺序、经典侧栏全套线性图标重绘、站源页轮播随主列表联动上滚与去冗余分类灰条、设置页单行快捷添加入口",
+    "versionName":  "20.6",
+    "versionCode":  10581,
+    "publishedAt":  "2026-12-14",
+    "notes":  "ArcaneTV 20.6 (10581) 更新说明\n\n优化：播放器进度条时间回到左右同排，恢复片名与格式徽章比例\n优化：播放控制栏状态圆点改为文字右侧居中对齐\n优化：媒体库分类页精简排序标签显示\n优化：配置类卡片标题居中，聚焦时超长说明支持走马灯滚动",
     "minSupportedCode":  0,
     "apks":  {
                  "arm32":  {
-                               "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v17.9/ArcaneTV-17.9-arm32.apk",
-                               "sha256":  "282db736158b648a0e490ab26580512aa34fc0aef3280580294b3832bb06af8f",
-                               "size":  74247212,
+                               "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v20.6/ArcaneTV-20.6-arm32.apk",
+                               "sha256":  "cae6356c5bb7f6ccde6f8f0ca0f99858ee6e1e5701a6b6b18a41e980a3f7f485",
+                               "size":  79618064,
                                "dm":  {
                                           "p28":  {
-                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v17.9/ArcaneTV-17.9-arm32-p28.dm",
-                                                      "sha256":  "ff5c558e58794c482575729824bab2e96940be9d53c2ed50a398a365f0e73412"
+                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v20.6/ArcaneTV-20.6-arm32-p28.dm",
+                                                      "sha256":  "3e1154f580be83db213013476b61c8e06d3c3af0a6d57a632d4139854dbf9ee1"
                                                   },
                                           "p31":  {
-                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v17.9/ArcaneTV-17.9-arm32-p31.dm",
-                                                      "sha256":  "173dc84cdbe314dd3660f377b174b8309d299750b3bb9dcc96fcfb1c85543438"
+                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v20.6/ArcaneTV-20.6-arm32-p31.dm",
+                                                      "sha256":  "a9103aa2132439b622cd7c023cd7734f54b7ee2344c32b3317dc33c246c07755"
                                                   }
                                       }
                            },
                  "arm64":  {
-                               "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v17.9/ArcaneTV-17.9-arm64.apk",
-                               "sha256":  "0fde8692624b89e617a82e9bface7fd56f0ef5bfebc91869ee0184f12ef62c7f",
-                               "size":  76835308,
+                               "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v20.6/ArcaneTV-20.6-arm64.apk",
+                               "sha256":  "4e1b4086bd79fdf33007ed717f632eb2c414b0644069f9b05b814984057c80d9",
+                               "size":  82426388,
                                "dm":  {
                                           "p28":  {
-                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v17.9/ArcaneTV-17.9-arm64-p28.dm",
-                                                      "sha256":  "ff5c558e58794c482575729824bab2e96940be9d53c2ed50a398a365f0e73412"
+                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v20.6/ArcaneTV-20.6-arm64-p28.dm",
+                                                      "sha256":  "3e1154f580be83db213013476b61c8e06d3c3af0a6d57a632d4139854dbf9ee1"
                                                   },
                                           "p31":  {
-                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v17.9/ArcaneTV-17.9-arm64-p31.dm",
-                                                      "sha256":  "173dc84cdbe314dd3660f377b174b8309d299750b3bb9dcc96fcfb1c85543438"
+                                                      "url":  "https://github.com/apatan937/ArcaneTV-Releases/releases/download/v20.6/ArcaneTV-20.6-arm64-p31.dm",
+                                                      "sha256":  "a9103aa2132439b622cd7c023cd7734f54b7ee2344c32b3317dc33c246c07755"
                                                   }
                                       }
                            }
